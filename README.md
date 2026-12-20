@@ -34,3 +34,18 @@ Git
 GitHub
 
 Windows
+🎯 Career Goals
+
+Continuously developing my technical knowledge and practical experience in IT networking, network administration, and cybersecurity.
+
+📚 Currently Learning
+
+Networking Fundamentals
+
+Cisco Networking
+
+Cybersecurity Fundamentals
+
+Network Infrastructure
+
+Technical Documentation
