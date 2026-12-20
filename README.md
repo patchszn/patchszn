@@ -1,16 +1,36 @@
-## Hi there 👋
+## Hi there I'm Bryson👋
 
-<!--
-**patchszn/patchszn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building my skills in networking, IT infrastructure, and cybersecurity through hands-on labs and personal projects.
+
+🖥️ Technical Skills
+
+Cisco Packet Tracer
+
+Network Topology Design
+
+Router & Switch Configuration
+
+IP Addressing and Subnetting
+
+VLAN Configuration
+
+Network Troubleshooting
+
+Windows Operating Systems
+
+Git & GitHub
+
+🔧 Tools & Technologies
+
+Cisco Packet Tracer
+
+Cisco IOS
+
+Git
+
+GitHub
+
+Windows
